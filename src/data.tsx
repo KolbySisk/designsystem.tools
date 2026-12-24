@@ -161,6 +161,10 @@ export const features: Feature[] = [
         title: 'Design Tokens (Figma plugin)',
         link: 'https://www.figma.com/community/plugin/888356646278934516/Design-Tokens',
       },
+      {
+        title: 'Tokenbook',
+        link: 'https://github.com/prosazhin/tokenbook',
+      },
     ],
     articles: [
       {
